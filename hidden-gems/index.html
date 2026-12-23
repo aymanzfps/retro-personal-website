@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hidden gems</title>
+<meta name="claude:search" content="A retro pixel art digging game about finding hidden gems. The player tunnels through six caves, and each dug tile shows how many steps away the nearest gem is, like a mix of Minesweeper and hot and cold. Lamp oil limits the digging. Sunset sky above, dark plum soil below.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Pixelify+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="view" role="img" aria-label="The cave. Move and dig with the arrow keys, or tap a tile."></canvas>
+  <header>
+    <h1>Hidden gems</h1>
+    <div class="hud">
+      <span id="cave"></span>
+      <span id="gems"></span>
+      <span class="oil"><span id="oiltext"></span><i><b id="oilbar"></b></i></span>
+    </div>
+  </header>
+  <div id="card" role="dialog" aria-labelledby="cardtitle" hidden>
+    <canvas id="cardgem" width="14" height="12"></canvas>
+    <h2 id="cardtitle"></h2>
+    <p id="cardtext"></p>
+    <button id="cardgo" class="main"></button>
+  </div>
+</div>
+<main>
+  <section id="play">
+    <p id="say" aria-live="polite"></p>
+    <div class="buttons">
+      <button id="hint">Hint (2 oil)</button>
+      <button id="again">New dig</button>
+      <button id="sound" aria-pressed="true">Sound on</button>
+    </div>
+    <h2>How to find them</h2>
+    <ul>
+      <li>Tap a tile beside your tunnel to dig it, or use the arrow keys.</li>
+      <li>The number shows how many steps away the nearest gem is, counting up, down, left and right.</li>
+      <li>Each dig burns one oil. Walking through tunnels is free.</li>
+      <li>Rocks can't be dug. Oil cans give you four more digs.</li>
+    </ul>
+  </section>
+  <section id="shelf">
+    <h2>Your collection</h2>
+    <div id="slots"></div>
+  </section>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
