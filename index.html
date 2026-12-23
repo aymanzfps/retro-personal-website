@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Ayman Rahim</title>
-<meta name="claude:search" content="A personal website drawn as a retro pixel art platform game. The page starts on a sunset hill and digs underground as you scroll, past an about section and buried projects, down to contact details. Visitors steer a small character with the keyboard or touch buttons to walk, jump, dig and climb through the page, open projects and collect four hidden gems. Also: portfolio, 8-bit or 16-bit homepage.">
+<meta name="claude:search" content="A personal website drawn as a retro pixel art platform game. The page starts on a sunset hill and digs underground as you scroll, past an about section and buried projects, down to contact details. Visitors can bump blocks, open projects and collect four hidden gems. Also: portfolio, 8-bit or 16-bit homepage.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Ayman Rahim, data science student at Purdue University.">
 <link rel="icon" href="img/favicon.png">
@@ -26,6 +26,7 @@
     <img class="block" style="--x:256;--y:104" src="img/brick.png" alt="">
     <button class="block" data-x="242" style="--x:242;--y:104" aria-label="Bump the first gem block"><img src="img/gemblock.png" alt=""></button>
     <button class="block" data-x="290" style="--x:290;--y:104" aria-label="Bump the second gem block"><img src="img/gemblock.png" alt=""></button>
+    <div id="hero" style="--x:262"><i></i></div>
   </div>
   <div class="wrap">
     <nav aria-label="Main">
@@ -36,13 +37,12 @@
     </nav>
     <h1>Ayman</h1>
     <p class="tag">Data science student at Purdue University</p>
-    <p class="keys">Arrow keys or WASD to move, space to jump (twice for higher), down to dig. Climb the rope to get back up.</p>
-    <p class="touch">Use the buttons below to move and jump. Down digs through the ground, and the rope takes you back up.</p>
+    <a class="btn" href="#about">Start digging</a>
   </div>
 </header>
 
 <main>
-  <div class="rope" aria-hidden="true"></div>
+  <div class="rope" aria-hidden="true"><img id="climber" src="img/climb.png" alt=""></div>
 
   <section id="about">
     <div class="wrap cols">
@@ -51,7 +51,6 @@
         <p>I’m Ayman Rahim, from Dhaka, Bangladesh. I’m majoring in data science at Purdue. I like it because you can take a large amount of data and quickly get information out of it with simple tools.</p>
         <p>Away from class I play video games, mostly Valorant.</p>
         <button class="find" aria-label="Pick up the gem in the soil"><img src="img/gem.png" alt=""></button>
-        <div class="plank" aria-hidden="true"></div>
       </div>
       <div>
         <h2>What I carry</h2>
@@ -87,7 +86,7 @@
         <article>
           <div class="room monitor"><img src="img/monitor.png" width="18" height="18" alt=""><button class="find" aria-label="Pick up the gem beside the computer"><img src="img/gem.png" alt=""></button></div>
           <h3>Personal website</h3>
-          <p>The site you are on, drawn as a retro game you can walk through.</p>
+          <p>The site you are on, drawn as a retro game you can dig through.</p>
           <button class="btn" data-open="project-website">Look closer</button>
         </article>
       </div>
@@ -97,6 +96,7 @@
 
 <footer id="contact">
   <div class="wrap">
+    <img class="me" src="img/hero.png" width="16" height="24" alt="">
     <div>
       <h2>You reached the bottom. Say hello.</h2>
       <p>Send me an email, or find me on GitHub and LinkedIn.</p>
@@ -140,16 +140,6 @@
   <p>A place to find out about me. The first version was a simple page. This one is a pixel art game world, with my skills in the soil, my projects in the cave and my contact details in the lake.</p>
   <div class="row"><a class="btn" href="https://www.cs.purdue.edu/homes/rahim0/homework2.html">See the first version</a><button data-close>Close</button></div>
 </dialog>
-
-<div id="hero" aria-hidden="true"><i></i></div>
-<button id="open" hidden>Open</button>
-
-<div id="pad" role="group" aria-label="Move the character">
-  <button data-key="left" aria-label="Left"><svg viewBox="0 0 8 8" aria-hidden="true"><path d="M5 0h1v8H5V7H4V6H3V5H2V3h1V2h1V1h1z"/></svg></button>
-  <button data-key="right" aria-label="Right"><svg viewBox="0 0 8 8" aria-hidden="true" transform="scale(-1 1)"><path d="M5 0h1v8H5V7H4V6H3V5H2V3h1V2h1V1h1z"/></svg></button>
-  <button data-key="down" aria-label="Dig or climb down"><svg viewBox="0 0 8 8" aria-hidden="true" transform="rotate(-90)"><path d="M5 0h1v8H5V7H4V6H3V5H2V3h1V2h1V1h1z"/></svg></button>
-  <button data-key="up" class="wide" aria-label="Jump or climb up">Jump</button>
-</div>
 
 <script src="main.js"></script>
 </body>
