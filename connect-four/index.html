@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Connect Four</title>
+<meta name="claude:search" content="A two-player Connect Four game drawn as retro pixel art. Players share one screen and take turns dropping gold X and red O pieces into a blue seven-column board in front of a sunset with a castle. It has undo, a new game button and a win count. Also: four in a row, 8-bit or 16-bit board game.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Connect Four for two players, in retro pixel art.">
+<link rel="icon" href="img/piece-x.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Pixelify+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Connect Four</h1>
+  <p id="status" role="status">Player 1, choose a column</p>
+
+  <div class="player" id="p1">
+    <div class="sign"><b>Player 1</b><span><img src="img/piece-x.png" alt="Plays X"> <i>Wins: <span id="wins1">0</span></i></span></div>
+    <img class="hero" src="img/player1.png" alt="">
+  </div>
+  <div class="board" id="board" role="group" aria-label="Board"></div>
+  <div class="player" id="p2">
+    <div class="sign"><b>Player 2</b><span><img src="img/piece-o.png" alt="Plays O"> <i>Wins: <span id="wins2">0</span></i></span></div>
+    <img class="hero" src="img/player2.png" alt="">
+  </div>
+
+  <div class="controls">
+    <button id="new">New game</button>
+    <button id="undo">Undo</button>
+    <p class="keys">Or press 1 to 7 to drop a piece</p>
+  </div>
+</main>
+<script src="game.js"></script>
+</body>
+</html>

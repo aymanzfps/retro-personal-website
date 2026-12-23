@@ -12,3 +12,4 @@ It is plain HTML, CSS and JavaScript with no build step. Open `index.html` in a 
 - `style.css` holds the look and layout
 - `main.js` holds the gems, block animations and pop-ups
 - `img/` holds the pixel art
+- `connect-four/` holds a two-player Connect Four game, based on my Java project
