@@ -1,7 +1,7 @@
 :root {
   color-scheme: dark;
   --cream: #fff3d6; --gold: #ffd97d; --wine: #5e1636; --blue: #3f56a0; --navy: #232c52;
-  --pixel: 'Pixelify Sans', 'Courier New', monospace;
+  --pixel: 'Silkscreen', 'Pixelify Sans', 'Courier New', monospace;
   /* One square of the board, sized to fit the screen both ways */
   --cell: clamp(38px, min((100vw - 48px) / 7, (100svh - 330px) / 7.7), 76px);
   /* The scene is 400 x 170 art pixels, with 26 of them below the grass line */
@@ -75,5 +75,5 @@ h1 { font-size: clamp(38px, 6vw, 60px); line-height: 1; color: #fff6d8; text-sha
   .controls { column-gap: 12px; }
 }
 @media (hover: none) { .keys { display: none; } }
-@media (max-width: 480px) { h1 { font-size: 36px; } #status { font-size: 19px; margin-top: 10px; } .controls { column-gap: 8px; } .controls button { padding: 0 10px; font-size: 18px; } }
+@media (max-width: 480px) { h1 { font-size: 36px; } #status { font-size: 19px; margin-top: 10px; } .player { gap: 4px; } .sign { padding: 5px 7px; } .sign span { gap: 6px; } .controls { column-gap: 8px; } .controls button { padding: 0 10px; font-size: 18px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
