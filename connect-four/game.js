@@ -93,6 +93,7 @@
     $('wins1').textContent = wins[0];
     $('wins2').textContent = wins[1];
     $('undo').disabled = turn === 0;
+    $('reset').disabled = !wins[0] && !wins[1];
     if (won) say(`Player ${next ? 1 : 2} wins!`, true);
     else if (over) say('The game ends in a draw!', true);
     else say(`Player ${next + 1}, choose a column`);
@@ -119,11 +120,17 @@
   }
 
   $('undo').onclick = () => {
-    if (winning.length) wins[(moves.length - 1) % 2] -= 1;
+    if (winning.length) {
+      // The count is already 0 if the wins were reset after this game ended
+      const player = (moves.length - 1) % 2;
+      wins[player] = Math.max(0, wins[player] - 1);
+    }
     moves.pop();
     replay();
     show();
   };
+  // Clears the score only. The game on the board carries on.
+  $('reset').onclick = () => { wins = [0, 0]; show(); };
   $('new').onclick = () => { moves = []; replay(); show(); };
 
   addEventListener('keydown', (e) => {

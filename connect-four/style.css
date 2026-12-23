@@ -72,7 +72,8 @@ h1 { font-size: clamp(38px, 6vw, 60px); line-height: 1; color: #fff6d8; text-sha
   .hero { width: 48px; margin: 0; }
   .sign { padding: 5px 9px; font-size: 18px; } .sign i { font-size: 17px; } .sign img { width: 24px; } .sign > span { margin-top: 2px; }
   .board { grid-area: 4 / 1 / 5 / -1; }
+  .controls { column-gap: 12px; }
 }
 @media (hover: none) { .keys { display: none; } }
-@media (max-width: 480px) { h1 { font-size: 36px; } #status { font-size: 19px; margin-top: 10px; } }
+@media (max-width: 480px) { h1 { font-size: 36px; } #status { font-size: 19px; margin-top: 10px; } .controls { column-gap: 8px; } .controls button { padding: 0 10px; font-size: 18px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
